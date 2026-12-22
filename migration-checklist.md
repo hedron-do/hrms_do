@@ -45,3 +45,4 @@ Build Dominican Republic HR and payroll localization as a separate Frappe app on
 - **2026-12-22:** Inventoried HRMS 16 native salary, payroll, expense, leave, attendance, and holiday models; mapped the Dominican `do_payroll` behavior to future `hrms_do` customizations without copying Odoo implementation.
 - **2026-12-22:** Resolved a scheduler startup `No module named 'hrms_do'` failure by verifying the editable package and restarting/migrating the Bench. All five apps are now active on `do.localhost`.
 - **2026-12-22:** Added and migrated company-scoped `Dominican Payroll Settings`; smoke-tested RNC normalization and invalid-length rejection. No TSS/IR-3 statutory constants or formulas were implemented.
+- **2026-12-22:** Added `[tool.bench.frappe-dependencies]` for Frappe, ERPNext, HRMS, and `erpnext_do`. Refreshed the editable package, built the app, and completed migration/cache verification.
