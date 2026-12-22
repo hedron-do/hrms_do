@@ -34,7 +34,11 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 - CI: Installs this app and runs unit tests on every push to `develop` branch.
 - Linters: Runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request.
 
+### Dependencies
+
+This app requires ERPNext, HRMS, and `erpnext_do`. It owns Dominican payroll, TSS, IR-3, holiday, commission, and expense localizations; fiscal ranges, accounting/e-CF, and DGII reports remain in `erpnext_do`.
+
 
 ### License
 
-gpl-3.0
+GPL-3.0-only.

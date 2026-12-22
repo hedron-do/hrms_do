@@ -1,0 +1,11 @@
+HRMS Do — Dominican Republic HRMS and Payroll Localization
+
+License: GNU General Public License v3.0 (GPL-3.0)
+
+Copyright: Hedron SRL and contributors
+
+Scope:
+- Dominican HR, payroll, TSS, IR-3, holiday, commission, and expense localizations.
+- Base fiscal/accounting and e-CF functionality remains in the ERPNext Do app.
+
+This app is built to extend ERPNext 16 and HRMS 16. It does not replace upstream HRMS data models or statutory rules without reviewed implementation and tests.
